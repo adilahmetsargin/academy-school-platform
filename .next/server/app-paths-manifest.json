@@ -1,0 +1,10 @@
+{
+  "/(auth)/login/page": "app/(auth)/login/page.js",
+  "/admin/staff/page": "app/admin/staff/page.js",
+  "/(public)/page": "app/(public)/page.js",
+  "/(public)/announcements/[id]/page": "app/(public)/announcements/[id]/page.js",
+  "/(public)/announcements/page": "app/(public)/announcements/page.js",
+  "/(public)/gallery/page": "app/(public)/gallery/page.js",
+  "/(public)/contact/page": "app/(public)/contact/page.js",
+  "/(public)/resources/page": "app/(public)/resources/page.js"
+}
