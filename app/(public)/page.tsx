@@ -22,8 +22,8 @@ export default async function HomePage() {
     <>
       <section className="relative min-h-[620px] overflow-hidden bg-navy text-white">
         <Image
-          src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=2200&auto=format&fit=crop"
-          alt="Students walking on a bright school campus"
+          src="https://images.unsplash.com/photo-1562774053-701939374585?q=80&w=2200&auto=format&fit=crop"
+           alt="Evergreen Academy campus"
           fill
           priority
           className="object-cover opacity-45"
